@@ -138,7 +138,7 @@
     Array.prototype.forEach.call(cards, function (c, i) {
       var d = el('button', 'dot');
       d.type = 'button';
-      d.setAttribute('aria-label', 'Show ' + c.querySelector('h3').textContent);
+      d.setAttribute('aria-label', 'Show ' + (c.querySelector('h3, strong') || c).textContent);
       d.addEventListener('click', function () { go(i); });
       dots.appendChild(d);
     });
@@ -217,6 +217,7 @@
       ul.appendChild(li);
     });
     box.appendChild(ul);
+    makeSlider(ul, 'Now building');
   }
 
   function readTime(p) {

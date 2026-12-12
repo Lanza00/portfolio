@@ -1,5 +1,14 @@
 [
   {
+    "name": "Kampung Quest",
+    "label": "Educational · Primary 1–3",
+    "description": "Bilingual (BM / English) maths game for Malaysian primary kids. Pick an animal friend, walk around the kampung and play Math Market: count fruit, buy fruit and give change in ringgit. No game over, just hints and stars, and questions can be read aloud.",
+    "tech": ["React", "TypeScript", "Vite", "Tailwind CSS", "Vitest"],
+    "image": "images/game-kampung-quest.jpg",
+    "github": "https://github.com/Lanza00/kampung-quest",
+    "demo": "https://lanza00.github.io/kampung-quest/"
+  },
+  {
     "name": "Gridlock Garden",
     "label": "Puzzle · 8×8 board",
     "description": "Cosy block-placement puzzle. Drag pastel garden tiles onto an 8×8 bed, fill rows and columns to make them bloom away, and chain combos for big scores. Has undo, hints, phone haptics and saves your best score. Made with Claude.",

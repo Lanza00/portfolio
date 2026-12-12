@@ -1,6 +1,12 @@
 {
   "now": [
     {
+      "title": "Kampung Quest Phase 2",
+      "note": "Adding Word Garden, Science Lab and Good Manners Street, and using stars to unlock places.",
+      "status": "ongoing",
+      "progress": 10
+    },
+    {
       "title": "Rebuilding this portfolio",
       "note": "Done: sliders, Posts, collapsible Experience, a favicon, and SEO so it now shows up on Google.",
       "status": "completed",
@@ -20,6 +26,40 @@
     }
   ],
   "posts": [
+    {
+      "date": "2026-12-12",
+      "tag": "Build log",
+      "title": "Building a bilingual maths game for kids",
+      "excerpt": "Kampung Quest is a BM / English maths game for Primary 1 to 3. This time the hard part wasn't the code, it was designing for 7-year-olds.",
+      "image": "images/game-kampung-quest.jpg",
+      "gallery": [
+        {
+          "src": "images/post-kampung-map-phone.jpg",
+          "caption": "The village map, and Give Change on a phone: work out the total, then drag the right notes in."
+        }
+      ],
+      "body": [
+        "Kampung Quest is set in a Malaysian village. Kids pick an animal friend (Kiki the mouse-deer, Belang the tiger, Tompok the tapir or Jambul the hornbill), walk around the map and play Math Market: count fruit, buy fruit and give change in ringgit. It's built with React, TypeScript, Vite, Tailwind CSS and Vitest.",
+        "Building for 7-year-olds meant a different set of rules from my other games:",
+        "- No game over. A mistake only brings a hint, and the second hint shows the answer, so nobody gets stuck.",
+        "- Stars reward trying alone, but finishing a round always earns at least one.",
+        "- Little reading needed. Buttons are big, and questions can be read aloud in BM or English.",
+        "- Private by design. There are no accounts and no names, and progress stays in the browser on that device.",
+        "- Questions are made fresh every round, and tests check that each one has the right answer and can always be solved.",
+        "What I learned: designing for young kids changes everything, from button size to how you handle a wrong answer.",
+        "Next up: Word Garden, Science Lab and Good Manners Street, and later tools for teachers to add their own questions."
+      ],
+      "links": [
+        {
+          "url": "https://lanza00.github.io/kampung-quest/",
+          "text": "Play Kampung Quest"
+        },
+        {
+          "url": "https://github.com/Lanza00/kampung-quest",
+          "text": "View code"
+        }
+      ]
+    },
     {
       "date": "2026-11-29",
       "tag": "AI experiment",
